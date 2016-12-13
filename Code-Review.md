@@ -8,8 +8,7 @@ It would be easier to understand what's happening there, if there were more comm
 ### Lines 186, 193:
 May be don't print it every time, but collect somewhere and print if needed?
 
-### Lines [72](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L72), 
-[93](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L93), [113](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L113), [139](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L139), [145](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L145):
+### Lines [72](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L72),[93](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L93), [113](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L113), [139](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L139), [145](https://github.com/lysuhin/Capo_multifiles/blob/master/detection.h#L145):
 
 Some functions can be private due to logic or, may be, put them ins, as far as I understand. 
 
